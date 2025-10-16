@@ -1,12 +1,12 @@
 import React, { useState, useCallback } from 'react';
 import { useApp } from '../context/AppContext';
 import { createMediaAdapter } from '../patterns/adapters';
-import { Card, CardContent, CardDescription, CardHeader, CardTitle } from './ui/button';
+import { Card, CardContent, CardDescription, CardHeader, CardTitle } from './ui/card';
 import { Button } from './ui/button';
 import { Input } from './ui/input';
 import { Label } from './ui/label';
 import { Upload, FileVideo, FileAudio, Link, Loader2 } from 'lucide-react';
-import { toast } from './ui/use-toast';
+import { toast } from '../hooks/use-toast';
 
 export function UploadZone() {
   const { addMediaToLibrary } = useApp();
